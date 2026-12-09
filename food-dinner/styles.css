@@ -1,0 +1,46 @@
+.fm-page{background:#fff;color:#000;font-family:Lato,'Lato Fallback',Arial,sans-serif}
+  .fm-wrap{max-width:1200px;margin:0 auto}
+  .fm-hero{position:relative;padding:250px 40px 120px;background:#000 url('https://irp.cdn-website.com/88f05ef7/dms3rep/multi/opt/Francasnsidedining-1920w.jpg') 50% 50%/cover no-repeat;color:#fff}
+  .fm-hero:before{content:"";position:absolute;inset:0;background:#000;opacity:.55}
+  .fm-hero .fm-wrap{position:relative}
+  .fm-hero h1{margin:0;font:300 55px/1 Raleway,'Raleway Fallback',Arial,sans-serif;color:#fff}
+  .fm-hero p{margin:22px 0 14px;font-size:20px}
+  .fm-btns{display:flex;flex-wrap:wrap;gap:20px 36px}
+  .fm-btn{display:inline-flex;align-items:center;justify-content:center;min-width:266px;min-height:57px;padding:16px 20px;background:#E5896A;color:#000;font:400 16px Lato,'Lato Fallback',Arial,sans-serif;text-transform:uppercase;text-decoration:none;border-radius:1px;margin:10px 0}
+  .fm-btn:hover{filter:brightness(1.08)}
+  .fm-btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+  .fm-menu{position:relative;background:#fff url('https://irp.cdn-website.com/88f05ef7/dms3rep/multi/opt/clean-gray-paper-1920w.png') 50% 50%;padding:75px 40px}
+  .fm-menu:before{content:"";position:absolute;inset:0;background:#fff;opacity:.5}
+  .fm-menu>.fm-wrap{position:relative}
+  .fm-icon{display:block;width:70px;height:71px;margin:0 auto 4px;fill:#000}
+  .fm-title{margin:0;text-align:center;font:300 44px/1.2 Raleway,'Raleway Fallback',Arial,sans-serif;color:#000}
+  .fm-sub{margin:10px 0 24px;text-align:center;font-size:16px;color:#000}
+  .fm-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+  .fm-strip .ph{display:block;padding-top:100%;background:#ddd center/cover no-repeat}
+  .fm-strip .ph.more{display:none}
+  .fm-strip.open .ph.more{display:block}
+  .fm-viewmore{display:block;margin:14px auto 0;background:none;border:0;cursor:pointer;font:400 16px Lato,'Lato Fallback',Arial,sans-serif;color:#000}
+  .fm-viewmore:hover{color:#E5896A}
+  .fm-viewmore[hidden]{display:none}
+  .fm-cat{padding-top:30px;scroll-margin-top:190px}
+  .fm-cat h2{margin:20px 0 40px;text-align:center;font:300 26px/1.25 Raleway,'Raleway Fallback',Arial,sans-serif;color:#000}
+  .fm-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 60px}
+  .fm-item .top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+  .fm-name{font-weight:700;font-size:16px;color:#000}
+  .fm-price{font-weight:700;font-size:16px;color:#000;white-space:nowrap}
+  .fm-desc{margin:6px 0 0;color:#333;font-size:15px;line-height:1.45}
+  .fm-gf{display:inline-block;margin-right:6px;padding:0 6px;border:1px solid #000;font-size:11px;letter-spacing:.06em;text-transform:uppercase;border-radius:2px}
+  .fm-notes{margin-top:60px;text-align:center}
+  .fm-notes p{margin:0 auto 6px;max-width:720px;color:#000}
+  .fm-notes a.inline{color:#000;font-weight:700}
+  .fm-notes .fm-btns{justify-content:center;margin-top:14px}
+  @media (max-width:900px){.fm-list{grid-template-columns:1fr}.fm-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:767px){
+    .fm-hero{padding:150px 20px 70px;text-align:center}.fm-hero h1{font-size:40px}.fm-hero p{font-size:17px}
+    .fm-btns{justify-content:center}.fm-btn{width:100%}
+    .fm-menu{padding:50px 20px}.fm-title{font-size:36px}.fm-cat{scroll-margin-top:110px}
+  }
+
+img[width][height] { height: auto; }
+
+.dmPopupTitle{display:none!important;}
