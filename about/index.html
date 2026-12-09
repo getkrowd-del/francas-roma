@@ -1013,7 +1013,7 @@
   });
   document.addEventListener('click',function(){document.querySelectorAll('.unifiednav__item-wrap.open').forEach(function(li){li.classList.remove('open');li.setAttribute('aria-expanded','false');});});
   /* Phone menu (current page highlighted) */
-  document.querySelectorAll('#krowdDrawer a[href^="/"]').forEach(function(a){var p=a.getAttribute('href');if(p!=='/'&&location.pathname.indexOf(p)===0||p==='/'&&location.pathname==='/'){a.classList.add('active');a.setAttribute('aria-current','page');}});
+  document.querySelectorAll('#krowdDrawer a[href^="/"]').forEach(function(a){var p=a.pathname,h=a.parentNode.querySelector('a[href]').pathname;if(p===h?location.pathname===h:location.pathname.indexOf(p)===0){a.classList.add('active');a.setAttribute('aria-current','page');}});
   /* Phone menu */
   var dr=document.getElementById('krowdDrawer'),bg=document.getElementById('krowdBurger');
   function setDr(o){dr.classList.toggle('open',o);dr.setAttribute('aria-hidden',!o);bg.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';}
@@ -1091,7 +1091,7 @@
 <script id="krowdFaqNavJs">
 (function(){
   /* "Frequently Asked Questions" is its own menu item instead of a sub-menu under Contact Us */
-  document.querySelectorAll('nav.unifiednav a[href^="/contact-us"]').forEach(function(c){
+  document.querySelectorAll('nav.unifiednav a[href$="/contact-us/"]').forEach(function(c){
     var cli=c.parentNode, sub=cli.querySelector(':scope>ul'); if(!sub) return;
     var depth=cli.getAttribute('data-depth'), top=depth==='0', after=cli;
     [].slice.call(sub.children).forEach(function(li){
