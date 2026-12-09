@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://getkrowd-del.github.io/francas-roma/wine-and-craft-beer/</loc>
-    <lastmod>2026-12-09T15:07:17.293Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://getkrowd-del.github.io/francas-roma/private-events/</loc>
-    <lastmod>2026-12-09T15:07:09.631Z</lastmod>
+    <loc>https://getkrowd-del.github.io/francas-roma/</loc>
+    <lastmod>2026-12-09T15:54:52.150Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://getkrowd-del.github.io/francas-roma/frequently-asked-questions/</loc>
-    <lastmod>2026-12-09T15:07:00.938Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://getkrowd-del.github.io/francas-roma/food-dinner/</loc>
-    <lastmod>2026-12-09T15:06:52.723Z</lastmod>
+    <lastmod>2026-12-09T15:54:45.165Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://getkrowd-del.github.io/francas-roma/contact-us/</loc>
-    <lastmod>2026-12-09T15:06:45.432Z</lastmod>
+    <lastmod>2026-12-09T15:54:40.662Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://getkrowd-del.github.io/francas-roma/about/</loc>
-    <lastmod>2026-12-09T15:06:37.214Z</lastmod>
+    <lastmod>2026-12-09T15:54:35.636Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://getkrowd-del.github.io/francas-roma/</loc>
-    <lastmod>2026-12-09T15:06:29.806Z</lastmod>
+    <loc>https://getkrowd-del.github.io/francas-roma/private-events/</loc>
+    <lastmod>2026-12-09T15:54:29.392Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://getkrowd-del.github.io/francas-roma/wine-and-craft-beer/</loc>
+    <lastmod>2026-12-09T15:54:24.412Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://getkrowd-del.github.io/francas-roma/food-dinner/</loc>
+    <lastmod>2026-12-09T15:54:18.050Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
