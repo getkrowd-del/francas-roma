@@ -1,0 +1,16 @@
+img[width][height] {
+  height: auto;
+}
+
+body[data-page-alias="wine-and-craft-beer"] #dm [data-show-on-page-only="wine-and-craft-beer"] {
+    display: block !important;
+  }
+
+.scrolloff
+{
+pointer-events:none !important;
+}
+
+#dm .mainBlog .postArticle div.authorBar span:nth-child(1),#dm .mainBlog .postArticle div.authorBar span:nth-child(2),#dm .blog-post ul.inner-post-details li:nth-child(2), ul.inner-post-details li:nth-child(1) {
+    display: none!important;
+}.dmPopupTitle{display:none!important;}
