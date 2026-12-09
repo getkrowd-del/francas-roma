@@ -1,0 +1,5 @@
+img[width][height] { height: auto; }
+
+body[data-page-alias="home"] #dm [data-show-on-page-only="home"] { display: block !important; }
+
+.dmPopupTitle{display:none!important;}
