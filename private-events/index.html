@@ -1016,11 +1016,11 @@
 (function(){
   var btn=document.getElementById('krowdChatBtn'),panel=document.getElementById('krowdChatPanel');
   if(!btn||document.querySelector('.krowd-bubble'))return;
-  btn.setAttribute('aria-label','Chat with Franca');
+  btn.setAttribute('aria-label','Chat with Bella');
   var seen=false;try{seen=sessionStorage.getItem('krowdBubble')==='x';}catch(e){}
   if(seen)return;
   var b=document.createElement('div');b.className='krowd-bubble';b.setAttribute('role','status');
-  b.innerHTML='<button class="bx" aria-label="Close message">&times;</button>&#x1F44B; Ciao! I&rsquo;m Franca. Join our <a href="https://vip.eatdrinklocals.com/index.cfm/1123" target="_blank" rel="noopener">VIP Club</a>, or ask me about live music, tonight&rsquo;s menu, or planning a party!';
+  b.innerHTML='<button class="bx" aria-label="Close message">&times;</button>&#x1F44B; Ciao! I&rsquo;m Bella. Join our <a href="https://vip.eatdrinklocals.com/index.cfm/1123" target="_blank" rel="noopener">VIP Club</a>, or ask me about tonight&rsquo;s events, the menu, or planning a party!';
   function hide(){b.remove();try{sessionStorage.setItem('krowdBubble','x');}catch(e){}}
   b.querySelector('.bx').addEventListener('click',function(e){e.stopPropagation();hide();});
   b.addEventListener('click',function(e){if(e.target.tagName==='A'){hide();return;}hide();btn.click();});
