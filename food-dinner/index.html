@@ -894,5 +894,25 @@
   setTimeout(function(){document.body.appendChild(b);},1500);
 })();
 </script>
+<style id="krowdPersonalMenuCss">#dm a.krowd-pm{margin-top:12px!important}#dm .fm-btns a.krowd-pm{margin-top:0!important}</style>
+<script id="krowdPersonalMenuJs">
+(function(){
+  var FOOD='https://menu.eatdrinklocals.com/index.cfm/1123', DRINKS='https://menu.eatdrinklocals.com/beer.cfm/1123';
+  document.querySelectorAll('a[href$=".pdf"]').forEach(function(a){
+    if(/pairing/i.test(a.textContent)) return;
+    var food=/food/i.test(a.href), drink=/wine|beer/i.test(a.href);
+    if(!food&&!drink) return;
+    var url=food?FOOD:DRINKS, row=a.closest('.dmRespRow')||a.parentNode;
+    if(row.querySelector('a.krowd-pm[href="'+url+'"]')||(a.nextElementSibling&&a.nextElementSibling.classList.contains('krowd-pm'))) return;
+    var b=a.cloneNode(true);
+    b.href=url; b.target='_blank'; b.rel='noopener'; b.removeAttribute('file'); b.removeAttribute('id');
+    b.querySelectorAll('[id]').forEach(function(e){e.removeAttribute('id');});
+    b.classList.add('krowd-pm'); b.classList.remove('ghost');
+    var t=b.querySelector('.text');
+    if(t) t.textContent=food?'PERSONALIZED MENU':'PERSONALIZED DRINK MENU'; else b.textContent=food?'Personalized Menu':'Personalized Drink Menu';
+    a.parentNode.insertBefore(b,a.nextSibling);
+  });
+})();
+</script>
 </body>
 </html>
