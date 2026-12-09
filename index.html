@@ -1111,7 +1111,7 @@
 <script id="krowdFaqNavJs">
 (function(){
   /* "Frequently Asked Questions" is its own menu item instead of a sub-menu under Contact Us */
-  document.querySelectorAll('nav.unifiednav a[href^="/contact-us"]').forEach(function(c){
+  document.querySelectorAll('nav.unifiednav a[href$="/contact-us/"]').forEach(function(c){
     var cli=c.parentNode, sub=cli.querySelector(':scope>ul'); if(!sub) return;
     var depth=cli.getAttribute('data-depth'), top=depth==='0', after=cli;
     [].slice.call(sub.children).forEach(function(li){
