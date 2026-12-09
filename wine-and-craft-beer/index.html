@@ -1355,7 +1355,7 @@
   function fill(box,sections){
     if(!box||!sections.length) return;
     box.querySelectorAll('.menuCategory').forEach(function(c){c.remove();});
-    box.insertAdjacentHTML('beforeend',sections.map(function(s,i){return category(s.name,s.items,i===0);}).join(''));
+    box.insertAdjacentHTML('beforeend',sections.map(function(s){return category(s.name,s.items,true);}).join(''));
   }
   function draw(list){
     var byName={},order=[];
