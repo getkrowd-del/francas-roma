@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://getkrowd-del.github.io/francas-roma/</loc>
+    <lastmod>2026-12-09T20:52:36.974Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://getkrowd-del.github.io/francas-roma/wine-and-craft-beer/</loc>
-    <lastmod>2026-12-09T20:51:31.553Z</lastmod>
+    <lastmod>2026-12-09T20:52:30.154Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://getkrowd-del.github.io/francas-roma/food-dinner/</loc>
+    <lastmod>2026-12-09T20:52:25.249Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -21,11 +31,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://getkrowd-del.github.io/francas-roma/food-dinner/</loc>
-    <lastmod>2026-12-09T20:50:01.063Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://getkrowd-del.github.io/francas-roma/contact-us/</loc>
     <lastmod>2026-12-09T20:49:52.902Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -33,11 +38,6 @@
   <url>
     <loc>https://getkrowd-del.github.io/francas-roma/about/</loc>
     <lastmod>2026-12-09T20:49:44.946Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://getkrowd-del.github.io/francas-roma/</loc>
-    <lastmod>2026-12-09T20:49:37.274Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
