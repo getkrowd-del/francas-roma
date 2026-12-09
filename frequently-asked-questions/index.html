@@ -931,5 +931,30 @@
 }
 </style>
 <style id="krowdMobileHero">@media (max-width:767px){#dm .dmBody section.dmHomeSection1{min-height:170px!important;padding:60px 30px!important;box-sizing:border-box}}</style>
+<style id="krowdMascotCss">
+  .krowd-chat-btn{width:120px!important;height:120px!important;right:12px!important;bottom:12px!important;border-radius:0!important;background:url(https://krowdimg.b-cdn.net/customer_images/1123/franca.gif) center bottom/contain no-repeat!important;box-shadow:none!important}
+  .krowd-chat-btn svg{display:none!important}
+  .krowd-chat-panel{bottom:140px!important}
+  .krowd-bubble{position:fixed;right:24px;bottom:138px;z-index:1000;max-width:250px;background:#251f1f;color:#fff;border:2px solid #E5896A;border-radius:14px;padding:16px 34px 16px 18px;font:400 15px/1.5 Lato,Arial,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.45);cursor:pointer}
+  .krowd-bubble a{color:#E5896A;font-weight:700;text-decoration:none}
+  .krowd-bubble .bx{position:absolute;top:6px;right:8px;background:none;border:0;color:#bbb;font-size:22px;line-height:1;cursor:pointer;padding:2px 4px}
+  @media (max-width:767px){.krowd-chat-btn{width:96px!important;height:96px!important}.krowd-bubble{bottom:112px;right:16px;max-width:230px;font-size:14px}.krowd-chat-panel{bottom:112px!important}}
+</style>
+<script id="krowdMascotJs">
+(function(){
+  var btn=document.getElementById('krowdChatBtn'),panel=document.getElementById('krowdChatPanel');
+  if(!btn||document.querySelector('.krowd-bubble'))return;
+  btn.setAttribute('aria-label','Chat with Franca');
+  var seen=false;try{seen=sessionStorage.getItem('krowdBubble')==='x';}catch(e){}
+  if(seen)return;
+  var b=document.createElement('div');b.className='krowd-bubble';b.setAttribute('role','status');
+  b.innerHTML='<button class="bx" aria-label="Close message">&times;</button>&#x1F44B; Ciao! I&rsquo;m Franca. Join our <a href="https://vip.eatdrinklocals.com/index.cfm/1123" target="_blank" rel="noopener">VIP Club</a>, or ask me about live music, tonight&rsquo;s menu, or planning a party!';
+  function hide(){b.remove();try{sessionStorage.setItem('krowdBubble','x');}catch(e){}}
+  b.querySelector('.bx').addEventListener('click',function(e){e.stopPropagation();hide();});
+  b.addEventListener('click',function(e){if(e.target.tagName==='A'){hide();return;}hide();btn.click();});
+  btn.addEventListener('click',hide);
+  setTimeout(function(){document.body.appendChild(b);},1500);
+})();
+</script>
 </body>
 </html>
