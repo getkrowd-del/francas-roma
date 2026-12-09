@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://getkrowd-del.github.io/francas-roma/wine-and-craft-beer/</loc>
-    <lastmod>2026-12-09T15:55:43.919Z</lastmod>
+    <loc>https://getkrowd-del.github.io/francas-roma/</loc>
+    <lastmod>2026-12-09T16:36:07.026Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://getkrowd-del.github.io/francas-roma/private-events/</loc>
-    <lastmod>2026-12-09T15:55:34.565Z</lastmod>
+    <loc>https://getkrowd-del.github.io/francas-roma/wine-and-craft-beer/</loc>
+    <lastmod>2026-12-09T16:35:59.087Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://getkrowd-del.github.io/francas-roma/frequently-asked-questions/</loc>
-    <lastmod>2026-12-09T15:55:25.817Z</lastmod>
+    <lastmod>2026-12-09T16:35:53.783Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://getkrowd-del.github.io/francas-roma/private-events/</loc>
+    <lastmod>2026-12-09T16:35:50.041Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://getkrowd-del.github.io/francas-roma/contact-us/</loc>
+    <lastmod>2026-12-09T16:35:46.476Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://getkrowd-del.github.io/francas-roma/about/</loc>
+    <lastmod>2026-12-09T16:35:43.552Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://getkrowd-del.github.io/francas-roma/food-dinner/</loc>
     <lastmod>2026-12-09T15:55:17.709Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://getkrowd-del.github.io/francas-roma/contact-us/</loc>
-    <lastmod>2026-12-09T15:55:08.996Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://getkrowd-del.github.io/francas-roma/about/</loc>
-    <lastmod>2026-12-09T15:55:01.067Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://getkrowd-del.github.io/francas-roma/</loc>
-    <lastmod>2026-12-09T15:54:52.150Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
