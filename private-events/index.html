@@ -1029,5 +1029,21 @@
 })();
 </script>
 <style id="krowdColImages">@media (min-width:768px){#dm .dmBody [id="1088014495"]>.dmRespColsWrapper,#dm .dmBody [id="1453596240"]>.dmRespColsWrapper{display:flex!important;align-items:stretch!important}#dm .dmBody div.u_1315673516{min-height:420px!important;background-size:cover!important;background-position:50% 50%!important}#dm .dmBody div.u_1655463674{min-height:360px!important}}</style>
+<script id="krowdLeadsMirrorJs">
+(function(){
+  var HOOK='https://ai.getkrowd.com/api/webhooks/flow/10689/';
+  var LEADS='https://api.getkrowd.com/v3/leads/index.cfm?companyId=1123&apiKey=krwd_97b013fd27492e0917be6406b1cdd4c9c89145fb55b8db7c3d9b30efb32';
+  var f=window.fetch; if(!f||f.krowdMirror) return;
+  window.fetch=function(url,opts){
+    try{
+      if(typeof url==='string'&&url.indexOf(HOOK)===0&&opts&&String(opts.method).toUpperCase()==='POST'&&opts.body){
+        f(LEADS,{method:'POST',headers:{'Content-Type':'application/json'},body:opts.body,keepalive:true}).catch(function(){});
+      }
+    }catch(e){}
+    return f.apply(this,arguments);
+  };
+  window.fetch.krowdMirror=true;
+})();
+</script>
 </body>
 </html>
