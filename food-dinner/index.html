@@ -914,5 +914,21 @@
   });
 })();
 </script>
+<script id="krowdLeadsMirrorJs">
+(function(){
+  var HOOK='https://ai.getkrowd.com/api/webhooks/flow/10689/';
+  var LEADS='https://api.getkrowd.com/v3/leads/index.cfm?companyId=1123&apiKey=krwd_97b013fd27492e0917be6406b1cdd4c9c89145fb55b8db7c3d9b30efb32';
+  var f=window.fetch; if(!f||f.krowdMirror) return;
+  window.fetch=function(url,opts){
+    try{
+      if(typeof url==='string'&&url.indexOf(HOOK)===0&&opts&&String(opts.method).toUpperCase()==='POST'&&opts.body){
+        f(LEADS,{method:'POST',headers:{'Content-Type':'application/json'},body:opts.body,keepalive:true}).catch(function(){});
+      }
+    }catch(e){}
+    return f.apply(this,arguments);
+  };
+  window.fetch.krowdMirror=true;
+})();
+</script>
 </body>
 </html>
