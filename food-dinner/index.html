@@ -930,5 +930,64 @@
   window.fetch.krowdMirror=true;
 })();
 </script>
+<style id="krowdFormHelpCss">
+  #dm .krowd-err-field{border:2px solid #e5484d!important;box-shadow:0 0 0 3px rgba(229,72,77,.25)!important;outline:none!important}
+  #dm .krowd-err-msg{display:block;margin:6px 0 2px;padding:5px 10px;border-radius:6px;background:#fde8e8;color:#a3171b;font:600 13px/1.35 Lato,Arial,sans-serif;text-align:left}
+  #dm .krowd-err-sum{margin:10px 0;padding:8px 12px;border-radius:6px;background:#fde8e8;color:#a3171b;font:700 14px/1.35 Lato,Arial,sans-serif;text-align:center}
+</style>
+<script id="krowdFormHelpJs">
+(function(){
+  function val(id){var e=document.getElementById(id);return e?e.value.trim():'';}
+  var EMAIL=/^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+  var FORMS={
+    kc_send:[
+      ['kc_name',function(v){return !v;},'Please enter your name'],
+      ['kc_email',function(v){return !EMAIL.test(v);},'Please enter a valid email address'],
+      ['kc_phone',function(v){return v.replace(/\D/g,'').length<10;},'Please enter a 10-digit phone number'],
+      ['kc_heard',function(v){return !v;},'Please tell us how you heard about us']
+    ],
+    ev_send:[
+      ['ev_name',function(v){return !v;},'Please enter your name'],
+      ['ev_email',function(v){return !EMAIL.test(v);},'Please enter a valid email address'],
+      ['ev_phone',function(v){return v!==''&&v.replace(/\D/g,'').length<10;},'Please enter a 10-digit phone number'],
+      ['ev_type',function(v){return !v;},'Please tell us what kind of event'],
+      ['ev_heard',function(v){return !v;},'Please tell us how you heard about us']
+    ]
+  };
+  function clearField(el){
+    el.classList.remove('krowd-err-field');el.removeAttribute('aria-invalid');
+    var m=document.getElementById(el.id+'_err');if(m)m.remove();
+  }
+  function showField(el,msg){
+    el.classList.add('krowd-err-field');el.setAttribute('aria-invalid','true');
+    var m=document.getElementById(el.id+'_err');
+    if(!m){m=document.createElement('span');m.id=el.id+'_err';m.className='krowd-err-msg';m.setAttribute('role','alert');el.insertAdjacentElement('afterend',m);}
+    m.textContent=msg;el.setAttribute('aria-describedby',m.id);
+  }
+  Object.keys(FORMS).forEach(function(btnId){
+    var btn=document.getElementById(btnId);if(!btn)return;
+    FORMS[btnId].forEach(function(r){
+      var el=document.getElementById(r[0]);if(!el)return;
+      if(r[0].indexOf('phone')<0||btnId==='kc_send'){ if(el.placeholder&&el.placeholder.indexOf('*')<0) el.placeholder=el.placeholder.replace(/:?\s*$/,'')+' *'; }
+      el.addEventListener('input',function(){ if(!r[1](el.value.trim())) clearField(el); });
+    });
+  });
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest&&e.target.closest('#kc_send,#ev_send');if(!btn)return;
+    var first=null,count=0;
+    FORMS[btn.id].forEach(function(r){
+      var el=document.getElementById(r[0]);if(!el)return;
+      if(r[1](val(r[0]))){showField(el,r[2]);count++;if(!first)first=el;}else clearField(el);
+    });
+    var sum=document.getElementById(btn.id+'_sum');
+    if(count){
+      e.preventDefault();e.stopImmediatePropagation();
+      if(!sum){sum=document.createElement('div');sum.id=btn.id+'_sum';sum.className='krowd-err-sum';sum.setAttribute('role','alert');btn.parentNode.insertAdjacentElement('beforebegin',sum);}
+      sum.textContent=count===1?'One thing is missing — it’s highlighted above.':count+' things are missing — they’re highlighted above.';
+      first.focus();
+    }else if(sum){sum.remove();}
+  },true);
+})();
+</script>
 </body>
 </html>
